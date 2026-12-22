@@ -1,0 +1,14 @@
+{
+  "name": "ellurubharath-test",
+  "displayName": "Ellurubharath Test",
+  "version": "0.1.0",
+  "description": "A minimal test plugin with one skill that confirms the plugin is installed and loaded.",
+  "author": {
+    "name": "belluru",
+    "url": "https://github.com/belluru"
+  },
+  "homepage": "https://github.com/belluru/ellurubharath-claude-test",
+  "repository": "https://github.com/belluru/ellurubharath-claude-test",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/belluru/ellurubharath-claude-test#privacy"
+}
